@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/pypomp/quant",
+  "commit": "526402cd49a84ffd21b4bfea385b33eefcf19f03",
+  "input_sha256": "71446b8d04f4790bb636b17c15d51a9ce8984294a6ceceda500a3aef05bf9ba2",
+  "cases": {
+    "published": {
+      "mean": -3749.7065,
+      "sd": 1.7613,
+      "replicates": 100,
+      "source": "results/validation_cpu_n100.jsonl",
+      "seed": 3,
+      "variant": "functional.pfilter/vmap",
+      "dtype": "float32"
+    },
+    "start_0": {
+      "mean": -7097.4724,
+      "sd": 24.8555,
+      "replicates": 20,
+      "source": "results/validation_cpu.jsonl",
+      "seed": 1,
+      "variant": "functional.pfilter/vmap",
+      "dtype": "float32"
+    },
+    "start_1": {
+      "mean": -5890.9204,
+      "sd": 4.9551,
+      "replicates": 20,
+      "source": "results/validation_cpu.jsonl",
+      "seed": 1,
+      "variant": "functional.pfilter/vmap",
+      "dtype": "float32"
+    },
+    "start_2": {
+      "mean": -12324.93,
+      "sd": 309.9623,
+      "replicates": 20,
+      "source": "results/validation_cpu.jsonl",
+      "seed": 1,
+      "variant": "functional.pfilter/vmap",
+      "dtype": "float32"
+    }
+  }
+}
