@@ -451,12 +451,14 @@ class PFResamplingConfig:
 
         References:
 
-            - For the stop_gradient method, see: Ścibior, A., & Wood, F. (2021).
-                Differentiable particle filtering without modifying the forward pass. [arXiv:2106.10314](https://arxiv.org/abs/2106.10314).
-            - For the soft method, see: Karkus, P., Hsu, D., & Lee, W. S. (2018, October). Particle filter networks with application to visual localization.
-                In Conference on Robot Learning (pp. 169-178). [Available Online](https://proceedings.mlr.press/v87/karkus18a.html).
-            - For a recent review of differentiable particle filters, see: Brady, J. J., Cox, B., Li, Y., & Elvira, V. (2025).
-                PyDPF: A Python Package for Differentiable Particle Filtering. [arXiv:2510.25693](https://arxiv.org/abs/2510.25693).
+        - For the stop_gradient method, see: Ścibior, A., & Wood, F. (2021).
+          Differentiable particle filtering without modifying the forward pass. [arXiv:2106.10314](https://arxiv.org/abs/2106.10314).
+        - For the resampling discount, see Tan, K., Abkemeier, A. J., He, K., Hooker, G., & Ionides, E. L. (2026).
+          Automatic Differentiation for Inference on Partially Observed Markov Process Models. [arXiv:2407.03085v2](https://arxiv.org/abs/2407.03085v2).
+        - For the soft method, see: Karkus, P., Hsu, D., & Lee, W. S. (2018, October). Particle filter networks with application to visual localization.
+          In Conference on Robot Learning (pp. 169-178). [Available Online](https://proceedings.mlr.press/v87/karkus18a.html).
+        - For a recent review of differentiable particle filters, see: Brady, J. J., Cox, B., Li, Y., & Elvira, V. (2025).
+          PyDPF: A Python Package for Differentiable Particle Filtering. [arXiv:2510.25693](https://arxiv.org/abs/2510.25693).
     """
 
     base_method: ResamplingBaseMethod = "systematic"

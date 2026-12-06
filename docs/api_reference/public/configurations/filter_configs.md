@@ -93,6 +93,20 @@ filter_config = dsx.configs.EnKFConfig(
 
 Projected forecast ensembles remain the raw ensemble even when the observation marginal is localized. For an `EnergyScore` intended to represent the localized Gaussian covariance, select `dsx.configs.ObservationScoringConfig(sample_source="gaussian_moments")`.
 
+## Particle filter gradients
+
+With Cuthbert's `"stop_gradient"` resampling, the default discount of 1 gives the full log-weight gradient correction. A smaller discount can reduce the variance of the score estimate at the cost of bias ([DMOP](https://arxiv.org/abs/2407.03085v2)).
+
+```python
+import dynestyx as dsx
+
+filter_config = dsx.configs.PFConfig(
+    resampling_method=dsx.configs.PFResamplingConfig(alpha=0.97),
+)
+```
+
+The [discrete-time LTI example](../../../deep_dives/discrete_time_lti_profile_likelihood.ipynb#resampling-discount-and-the-profile-score) compares three discounts with the exact Kalman score.
+
 ## Discrete Time Configuration Classes
 
 ::: dynestyx.configs.filters
