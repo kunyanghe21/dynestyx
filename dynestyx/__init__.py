@@ -17,6 +17,7 @@ from dynestyx.discretizers import (
 )
 from dynestyx.evaluation import Evaluation
 from dynestyx.inference.filters import Filter
+from dynestyx.inference.iterated_filtering import iterated_filtering
 from dynestyx.inference.latent.builder import LatentPathBuilder
 from dynestyx.inference.smoothers import Smoother
 from dynestyx.models import (
@@ -130,6 +131,7 @@ __all__ = [
     "ObservationControlAlignment",
     "ObservationModel",
     "Filter",
+    "iterated_filtering",
     "Evaluation",
     "LatentPathBuilder",
     "PreparedModel",
