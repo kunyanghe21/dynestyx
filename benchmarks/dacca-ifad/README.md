@@ -9,6 +9,6 @@ We fitted the model to 600 monthly death counts using the 100 starting points fr
 
 We scored each fit with 36 particle filters, averaging the likelihoods before taking the log. We ran 36 fresh filters at the best fit (Monte Carlo SE 0.17). The PyPOMP values come from the first IFAD-0.97 row in the [published comparison](https://github.com/pypomp/dmop/blob/024afacd75c6e471cdb16bf5cd1b53d3f4e5dec9/imgs/precise_table.tex).
 
-![Log-likelihood through IF2 and Adam, with the full range of all 100 starts in the lower panel](trace.png)
+![Median particle-filter log-likelihood and 10th–90th percentiles during IF2 and Adam, with the PyPOMP final median for comparison](trace.png)
 
-Adam improved the score at 99 of the 100 starts. Start 53 fell to −24,868 and is visible in the lower panel. The [scores for each start](scores.csv) give the log-likelihood and Monte Carlo SE after the IF2 warm start and after Adam.
+The panels use different vertical scales. Each iterate uses one filter and each stage endpoint uses 36. The median over all 100 starts was −7,457 before the first IF2 iteration. Adam improved the score at 99 starts. Start 53 finished at −24,868. The [scores for each start](scores.csv) give the log-likelihood and Monte Carlo SE after each stage.
